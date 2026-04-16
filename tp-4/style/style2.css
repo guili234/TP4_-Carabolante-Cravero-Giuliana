@@ -1,0 +1,48 @@
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffc1cc, #d8b4fe);
+  align-items: center;
+  justify-items: center;
+}
+
+.tarjeta {
+  border: 2px solid black;
+  background-color: rgb(213, 193, 225);
+  height: 550px;
+  width: 450px;
+  border-radius: 5%;
+}
+.banner{
+  width: 450px;
+  height: 40%;
+  background-image: url("../img/imagen4.jpeg");
+  background-size: cover;
+  border-radius: 9% 9% 0% 0%;
+}
+.imagen3{
+  border-radius: 100%;
+  border: 3px solid rgb(0, 0, 0);
+  position: absolute;
+  left: 45%;
+  top: 25%;
+}
+
+h1{
+  text-align: center;
+  margin-top: 12%;
+}
+
+h2{
+  text-align: center;
+  font-size: medium;
+  margin-top: 2%;
+
+}
+
+p{
+  text-align: justify;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 2%;
+  margin-top: 4%;
+  margin-right: 2%;
+}
